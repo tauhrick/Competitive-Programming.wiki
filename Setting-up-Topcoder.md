@@ -1,12 +1,12 @@
 1. Download java applet from [here](http://www.topcoder.com/contest/arena/ContestAppletProd.jnlp).
 
-2. Use these commands to install java environment.
+2. Install java environment.
 
 ```
 sudo apt install default-jre icedtea-netx
 ```
 
-3. Now, you can open arean using this command.
+3. Now, you can open arena using this command.
 
 ```
 javaws ContestAppletProd.jnlp
